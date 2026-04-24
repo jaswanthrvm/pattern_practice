@@ -7,6 +7,8 @@ for i in range(1,n+1):
             print(" ",end="")
     print()
 
+print("-"*40)
+
 n=4
 for i in range(1,n+1):
     for j in range(1,n+3):
@@ -16,7 +18,7 @@ for i in range(1,n+1):
             print(" ",end="")
     print()
     
-
+print("-"*40)
 n=4
 for i in range(1,n+1):
     for j in range(n-i):
@@ -26,12 +28,15 @@ for i in range(1,n+1):
     print()
 
 
+print("-"*40)
 
 n=4
 for i in range(1,n+1):
     for j in range(i):
         print("*",end="")
     print()
+
+print("-"*40)
 
 n=4
 for i in range(1,n+1):
@@ -41,6 +46,7 @@ for i in range(1,n+1):
         print("*",end="")
     print()
 
+print("-"*40)
 
 n=4
 for i in range(1,n+1):
@@ -53,6 +59,7 @@ for i in range(1,n+1):
     print()
 
 
+print("-"*40)
 
 
 n=4
@@ -63,6 +70,8 @@ for i in range(1,n+1):
         print("*",end="")
     print()
 
+print("-"*40)
+
 n=4
 for i in range(1,n+1):
     for j in range(1,n+4):
@@ -72,6 +81,7 @@ for i in range(1,n+1):
             print(" ",end="")
     print()
 
+print("-"*40)
 
 n=4
 for i in range(1,n+1):
@@ -82,6 +92,9 @@ for i in range(n-1,0,-1):
     for j in range(i):
         print("*",end="")
     print()
+
+print("-"*40)
+
 
 n=4
 for i in range(1,n+1):
@@ -99,6 +112,8 @@ for i in range(1,n+1):
 
         print()
    
+
+print("-"*40)
 
 n=int(input("Enter a number: "))
 for i in range(n):
@@ -121,6 +136,9 @@ for i in range(1, num):
         print("*",end="")
     print()
 
+
+print("-"*40)
+
 n=4
 y=1
 for i in range(1,n+1):
@@ -129,6 +147,8 @@ for i in range(1,n+1):
         print(y,end="")
     print()
 
+print("-"*40)
+
 n=4
 for i in range(1,n+1):
     y=1
@@ -136,7 +156,7 @@ for i in range(1,n+1):
         print(y,end="")
         y+=1
     print()
-
+print("-"*40)
 n=4
     
 for i in range(1,n+1):
@@ -147,6 +167,7 @@ for i in range(1,n+1):
             print(y,end="")
             
         print()
+print("-"*40)
 
 n=4
 for i in range(1,n+1):
@@ -182,6 +203,9 @@ for i in range(1,n+1):
 
     """""
 
+print("-"*40)
+
+
 n=4
 y=10
 for i in range(n,0,-1):
@@ -191,6 +215,7 @@ for i in range(n,0,-1):
     print()
 
 
+print("-"*40)
 
 n=4
 y=7
@@ -207,6 +232,7 @@ for i in range(1,n+1):
         
     print()
     
+print("-"*40)
 
 n=4
 y=6
@@ -226,6 +252,7 @@ for i in range(n):
     
    print()
    y-=1
+print("-"*40)
 
 n=4
 y=3
@@ -235,7 +262,7 @@ for i in range(1,n+1):
         
     print()
     y+=1
-    
+
 
 n=4
 y=3
@@ -249,6 +276,9 @@ for i in range(1,n+1):
     
    print()
 
+print("-"*40)
+
+
 n=4 
 y=3
 for i in range(1,n+1):
@@ -258,6 +288,7 @@ for i in range(1,n+1):
     print()
     y+=1
 
+print("-"*40)
 
 n=3
 y=5
@@ -267,12 +298,14 @@ for i in range(n,0,-1):
     print()
     y-=1
 
+print("-"*40)
 
 n=5
 for i in range(1,n+1):
     for j in range(i):
         print(i,end=" ")
     print()
+print("-"*40)
 
 n=5
 y=1
@@ -281,6 +314,7 @@ for i in range(1,n+1):
         print(y,end=" ")
     print()
     y+=1
+print("-"*40)
 
 n=5
 
@@ -292,6 +326,7 @@ for i in range(1,n+1):
         y+=1
     print()
 
+print("-"*40)
 
 n = 3
 y = 1
@@ -302,6 +337,7 @@ for i in range(1, n+1):
         y += 1
     print()
 
+print("-"*40)
 
 n=5
 y=1
@@ -310,6 +346,7 @@ for i in range(n,0,-1):
         print(y,end=" ")
     print()
     y+=1
+print("-"*40)
 
 n=5
 y=1
@@ -318,6 +355,7 @@ for i in range(1,n+1):
         print(y,end=" ")
     print()
     y+=1
+print("-"*40)
 
 n=5
 y=5
@@ -326,12 +364,18 @@ for i in range(1,n+1):
         print(y,end=" ")
     print()
 
+print("-"*40)
+
+
 n=5
 y=5
 for i in range(n,0,-1):
     for j in range(i):
         print(y,end=" ")
     print()
+
+print("-"*40)
+
 
 n=5
 
@@ -344,6 +388,8 @@ for i in range(n):
         
     print()
 
+print("-"*40)
+
 n=5
 y=1
 for i in range(1,n+1):
@@ -353,6 +399,7 @@ for i in range(1,n+1):
         
     print()
     y+=2
+print("-"*40)
 
 n=5
 y=5
@@ -362,12 +409,14 @@ for i in range(1,n+1):
     print()
     y-=1
 
-    
+print("-"*40)
+
 n=5
 for i in range(n,0,-1):
     for j in range(i,0,-1):
         print(j,end="")
     print()
+print("-"*40)
 
 n=4
 y=1
